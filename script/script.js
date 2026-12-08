@@ -41,14 +41,14 @@ async function getSongs(folder) {
     let html = "";
     for (const song of songs) {
         html += `<li>
-                    <img class="invert" src="/img/music.svg" alt="">
+                    <img class="invert" src="img/music.svg" alt="">
                     <div class="info">
                         <div>${decodeURIComponent(song)}</div>
                         <div>XYZ Artist</div>
                     </div>
                     <div class="playnow">
                         <span>Play Now</span>
-                        <img class="invert" src="/img/play.svg" alt="">
+                        <img class="invert" src="img/play.svg" alt="">
                     </div>
                  </li>`;
     }
